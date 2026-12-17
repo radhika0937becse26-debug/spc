@@ -1,0 +1,9 @@
+Aim:- Write a program to demonstrate different data types and type modifiers . Print sizes using sizeof()and perform sample arithmetic operators.
+
+Concept used:-
+1.	Data Types: int, float, double, char.
+2.	Type Modifiers: short, long, signed, unsigned.
+3.	sizeof(): Finds the memory size of a data type or variable.
+4.	Arithmetic Operators: +, -, *, /, %.
+5.	printf(): Displays values and sizes.
+6.	Type Casting: Converts one data type into another.
