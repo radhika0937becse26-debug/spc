@@ -1,0 +1,8 @@
+Aim:- Write a program using ternary operator to find the max of 3 numbers. Perform  type casting between int ,float and char types.
+Concept used:
+1.	Ternary Operator (?:): Used as a shortcut for if-else statements.
+2.	Maximum of Three Numbers: Compares three numbers and finds the largest.
+3.	Type Casting: Converts one data type into another.
+4.	Integer to Float: Converts an integer into a decimal value.
+5.	Float to Integer: Converts a decimal value into an integer.
+6.	Character Type: Stores a single character
