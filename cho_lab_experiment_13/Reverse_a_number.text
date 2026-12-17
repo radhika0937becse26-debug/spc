@@ -1,0 +1,7 @@
+Aim:- Create a program to count the digits in a number and then print the reverse of the number also.
+Concept used:-
+1.	while Loop: Repeats until the number becomes zero.
+2.	Modulus (%): Extracts the last digit.
+3.	Division (/): Removes the last digit.
+4.	Counter: Counts the total number of digits.
+5.	Reverse Logic: Reverses the number using multiplication and addition
