@@ -1,0 +1,7 @@
+Aim:- Write a program to print the following pattern right angle triangle.
+Concept used:-
+1. Concept Used
+•	Nested for loop
+•	Outer loop controls the rows.
+•	Inner loop prints the stars (*).
+•	printf("\n") moves to the next line
