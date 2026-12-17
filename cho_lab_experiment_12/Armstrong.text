@@ -1,0 +1,9 @@
+Aim:- Create a program to check if number is Armstrong or not using for loop.
+
+Concept used:
+1.	for Loop: Repeats statements until the condition becomes false.
+2.	Modulus (%): Extracts the last digit of a number.
+3.	Division (/): Removes the last digit.
+4.	Multiplication: Calculates the cube of each digit.
+5.	if-else: Checks whether the number is Armstrong or not.
+6.	Variables: Store the original number, digit and sum.
