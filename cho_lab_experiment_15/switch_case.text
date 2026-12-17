@@ -1,0 +1,11 @@
+Aim:- Write a program using switch case statement.
+(i)To check that an input alphabet is vowel or consonant.
+(ii) To check whether a number is positive, negative or zero.
+Concept used:-
+1.	switch-case: Used for multiple condition checking.
+2.	case: Defines different possible choices.
+3.	break: Terminates a case.
+4.	default: Executes when no case matches.
+5.	if-else: Checks positive, negative or zero.
+6.	scanf(): Takes input from the user.
+7.	printf(): Displays the result.
