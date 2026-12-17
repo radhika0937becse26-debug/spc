@@ -1,0 +1,9 @@
+Aim:- Write C program to make user input of name, age and marks in three subjects. Print the details in a formatted way.  
+
+Concept used:-
+1.	Variables: Store name, age and marks.
+2.	Data Types: char, int and float.
+3.	scanf(): Takes input from the user.
+4.	printf(): Displays output on the screen.
+5.	String: Stores the student's name.
+6.	Formatted Output: Displays details in an organized manner.
