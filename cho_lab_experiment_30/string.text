@@ -1,0 +1,6 @@
+Aim:- Write a menu driven program to show the use of in-built string functions like strlen, strcpy, strcmp,strrev etc.
+Concept used:-
+•	strlen() – Finds string length.
+•	strcpy() – Copies one string into another.
+•	strcmp() – Compares two strings.
+•	strrev() – Reverses a string.
