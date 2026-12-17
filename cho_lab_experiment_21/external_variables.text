@@ -1,0 +1,6 @@
+Aim:- Experiment with auto, static ,register and extern variables.
+Concept used:-
+•	Auto: Default storage class of local variables.
+•	Static: Retains its value between function calls.
+•	Register: Requests storage in a CPU register for faster access.
+•	Extern: Declares a global variable defined elsewhere
