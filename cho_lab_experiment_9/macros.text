@@ -1,0 +1,9 @@
+Aim:- Write a program using macros and preprocessor directives. Use # define to create constants and include stdio.h to demonstrate the effect of comments in your code.  
+Concept used:-
+1.	Preprocessor Directives: Instructions processed before compilation.
+2.	#include: Includes header files in the program.
+3.	#define: Defines constants and macros.
+4.	Macros: Used to define reusable expressions.
+5.	Comments: Explain code and are ignored by the compiler.
+6.	Single-line Comment: Written using //.
+7.	Multi-line Comment: Written using /* */.
