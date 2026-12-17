@@ -1,0 +1,14 @@
+Aim:- Write a user defined functions for (a) checking prime number (b) swapping two numbers.
+
+a) User Defined Function to Check Prime Number
+1. Concept Used
+1. User-defined function
+2.for loop
+3.if-else condition
+4.Modulus operator (%)
+b)user Defined Function to Swap Two Numbers
+Concept used:
+•	User-defined function
+•	Call by reference (pointers)
+•	Temporary variable
+•	Swapping values
