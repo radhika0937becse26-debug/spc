@@ -1,0 +1,8 @@
+Aim:- Install C compiler (GCC/Code: Blocks),set up IDE, compile and run the first “Hello, World!” program. Understand  program structure, preprocessors and compilation flow.
+Concept Used:-
+1.	Compiler (GCC): Converts C language code into machine code.
+2.	IDE (Code::Blocks): Used to write, compile and run C programs.
+3.	Preprocessor: Processes header files using #include.
+4.	Header File: stdio.h provides input/output functions.
+5.	Main Function: Execution of a C program starts from main().
+6.	printf(): Displays output on the screen.
