@@ -1,0 +1,9 @@
+Aim:- Create a program using while loop to print the sum of first n natural numbers.
+Concept used:-
+Concept Used
+1.	while Loop: Repeats statements while a condition is true.
+2.	Variable: Stores the number and sum.
+3.	scanf(): Takes input from the user.
+4.	printf(): Displays the result.
+5.	Increment Operator (++): Increases the counter by 1.
+6.	Accumulator: Adds natural numbers to calculate the total.
