@@ -1,0 +1,9 @@
+Aim:- Implement a program to generate the Fibonacci series.
+Concept used:-
+1. Concept Used
+1.	Fibonacci Series: A series in which each number is the sum of the previous two numbers.
+2.	for Loop: Repeats statements to generate the series.
+3.	Variables: Store the previous two numbers and the next term.
+4.	Addition Operator (+): Calculates the next term.
+5.	printf(): Displays the Fibonacci series.
+6.	scanf(): Takes the number of terms from the user.
