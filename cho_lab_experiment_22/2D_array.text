@@ -1,0 +1,6 @@
+Aim:- Create a program to store marks of students in array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition. 
+Concept used:-
+•	One-dimensional array
+•	for loop
+•	Total and average calculation
+•	Finding highest and lowest marks
